@@ -1,3 +1,5 @@
+In this page you will find information about the addons contained on this repo.
+
 ### Cursor Control
 
 * Version: 0.7 
