@@ -21,4 +21,4 @@ Information here: https://vimeo.com/33858992
 
 * Version: 2
 * Author: SayProductions
-* url: http://blenderartists.org/forum/showthread.php?239946-Window-Generator
+* url: http://blenderartists.org/forum/showthread.php?270422-AddOn-Window-Generator-2
