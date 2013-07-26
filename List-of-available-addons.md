@@ -33,6 +33,14 @@ Instead, describe the city you want in Suicidator with a few parameters, such as
 * Author: Arnaud Couturier (piiichan)
 * url: http://cgchan.com/suicidator/
 
+### Sun position
+When properly installed, theSun position panel resides in the World panel under the Properties header.
+Options now include an interactive world map with sunrise/sunset options as well as
+a simple mode of binding the sun with an Environment Texture. 
+* Version: 0.3
+* Author: Xaire 
+* url:http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Sun_Position
+
 ### Window Generator
 Information here: https://vimeo.com/33858992
 
