@@ -13,6 +13,16 @@ Specifically coded to behave like the CAD functions 'Extend Towards', 'Trim' and
 * Author: zeffii (dealga mcardle) and contributors. 
 * url: http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/Edge_Slice
 
+### Render to print
+Script used to set the size of the render for a print.
+You can set the size in centimeters, change the DPI and, optionally, set the pixel size to obtain the actual size.
+You can choose the size of the render from various print standard size.
+Activate the script in User Preferences > Add Ons > Render 
+
+* Version: 0.2 - 2011.7.7 
+* Authors: Marco Crippa (Krypt), updated by Dealga McArdle (zeffii) 
+* url: http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Render/Render_to_Print and http://krypt77.altervista.org/
+
 ### Suicidator City Engine
 Suicidator is a city generator.
 
