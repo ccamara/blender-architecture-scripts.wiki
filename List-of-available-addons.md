@@ -6,6 +6,13 @@ This addon gives you fingertip control of the 3d cursor. May be helpful in simpl
 * Author: organ Mörtsell (Seminumerical)
 * Url: http://blenderpythonscripts.wordpress.com/ and http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Cursor_Control
 
+### Edge Tools
+Specifically coded to behave like the CAD functions 'Extend Towards', 'Trim' and 'Weld'. With the difference that at present you can do this operation only on 2 edges at a time. 
+
+* Version: 0.5a 
+* Author: zeffii (dealga mcardle) and contributors. 
+* url: http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/Edge_Slice
+
 ### Suicidator City Engine
 Suicidator is a city generator.
 
