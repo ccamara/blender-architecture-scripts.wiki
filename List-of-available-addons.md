@@ -4,7 +4,7 @@ In this page you will find information about the addons contained on this repo.
 This addon gives you fingertip control of the 3d cursor. May be helpful in simple CAD drawings of mechanics or architecture. Feel free to try it for yourself. 
 * Version: 0.7 
 * Author: organ Mörtsell (Seminumerical)
-* Url: http://blenderpythonscripts.wordpress.com/ http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Cursor_Control
+* Url: http://blenderpythonscripts.wordpress.com/ and http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Cursor_Control
 
 ### Suicidator City Engine
 Suicidator is a city generator.
