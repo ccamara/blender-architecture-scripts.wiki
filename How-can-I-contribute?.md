@@ -11,5 +11,9 @@ If you are missing an addon you think it would be useful for architectonic purpo
  * Provide a link to the addon official webpage (preferably blender's wiki)
  * Provide description of their functionallity and why do you think it is suitable for architecture.
 
-## Contribute with tutorials
+## Contribute to this wiki
+### Adding tutorials
 If you know a tutorial or handbook related to these addons you are welcome to create a new wiki page.If you are copying those contents from somewhere else please make sure that you have permissions to do so and make sure to link the original source.
+
+### Reviewing and expanding texts
+If you think you can improve this website in any way, please do so!
