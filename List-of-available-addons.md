@@ -17,7 +17,8 @@ Specifically coded to behave like the CAD functions 'Extend Towards', 'Trim' and
 Simple script that could create floor boards suitable for architectural renders like those available in some other modelling packages
 * Version: 0.0.1
 * Author: michel anders
-* url: http://blenderthings.blogspot.nl/2013/07/generate-floor-boards-quick-and-simple.html
+* url: http://blenderthings.blogspot.nl/2013/07/generate-floor-boards-quick-and-simple.html and https://github.com/varkenvarken/blenderaddons
+
 ### Render to print
 Script used to set the size of the render for a print.
 You can set the size in centimeters, change the DPI and, optionally, set the pixel size to obtain the actual size.
