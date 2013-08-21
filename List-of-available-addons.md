@@ -19,6 +19,12 @@ Simple script that could create floor boards suitable for architectural renders 
 * Author: michel anders
 * url: http://blenderthings.blogspot.nl/2013/07/generate-floor-boards-quick-and-simple.html and https://github.com/varkenvarken/blenderaddons
 
+### Mesh offset edges
+This addon introduces a cad-like feature, which create edges that have consistent distance from original selected edges.
+* Version: 0.1.3
+* Author: Hidesato Ikeya
+* url: http://blenderartists.org/forum/showthread.php?304353-Addon-Offset-Edges&p=2446670#post2446670
+and https://github.com/Bombaba/BlenderPythonScripts/blob/master/mesh_offset_edges.py
 ### Render to print
 Script used to set the size of the render for a print.
 You can set the size in centimeters, change the DPI and, optionally, set the pixel size to obtain the actual size.
