@@ -50,6 +50,6 @@ a simple mode of binding the sun with an Environment Texture.
 ### Window Generator
 Information here: https://vimeo.com/33858992
 
-* Version: 2
+* Version: 2.1
 * Author: SayProductions
 * url: http://blenderartists.org/forum/showthread.php?270422-AddOn-Window-Generator-2
