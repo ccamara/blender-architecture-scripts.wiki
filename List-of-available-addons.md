@@ -60,3 +60,11 @@ Information here: https://vimeo.com/33858992
 * Version: 2.1
 * Author: SayProductions
 * url: http://blenderartists.org/forum/showthread.php?270422-AddOn-Window-Generator-2
+
+### Sverchock
+Parametric tools for architecture in Blender. Similar to Rhino + Grasshopper.
+
+* Version: 0.2.7
+* Authors: Alexander Nedovizin, Nikita Gorodetskiy, Linus Yng, Agustin Gimenez
+* Homepage: http://nikitron.cc.ua/sverchok.html
+* Repository: https://github.com/nortikin/sverchok/
