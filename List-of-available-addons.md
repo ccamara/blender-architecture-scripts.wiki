@@ -26,6 +26,14 @@ This addon introduces a cad-like feature, which create edges that have consisten
 * url: http://blenderartists.org/forum/showthread.php?304353-Addon-Offset-Edges&p=2446670#post2446670
 and https://github.com/Bombaba/BlenderPythonScripts/blob/master/mesh_offset_edges.py
 
+### Object Assembler
+Object Assembler is a free addon for Blender to quickly and easily assemble predefined models with automatic alignment. Those models may consist of meshes, materials, lamps, actions, text, lattices, armatures, empties, speakers or force fields. You can create your own models or download fully modelled, cycles-ready models from the model library.
+
+* Version 1.0 (this repo uses git submodules, so it will make it easier to sync with official Object Assembler's repo)
+* Author: Nikolaus Morawitz (ni-ko-o-kin), www.emptygraphics.com
+* URL: http://www.emptygraphics.com/scripts/details/1/
+
+
 ### Render to print
 Script used to set the size of the render for a print.
 You can set the size in centimeters, change the DPI and, optionally, set the pixel size to obtain the actual size.
