@@ -19,6 +19,15 @@ Simple script that could create floor boards suitable for architectural renders 
 * Author: michel anders
 * url: http://blenderthings.blogspot.nl/2013/07/generate-floor-boards-quick-and-simple.html and https://github.com/varkenvarken/blenderaddons
 
+### Material Library
+Matlib VX is a Blender addon that will create a material library. You can save, load and categorize  materials that can be shared acrosss all your projects.
+
+This version uses a blend file as database so all external render engines, all node materials and textures are supported. It also makes use of blender compression.
+
+* Version: 0.5.5
+* Author: Mackraken
+* URL: https://sites.google.com/site/aleonserra/home/scripts/matlib-vx
+
 ### Mesh offset edges
 This addon introduces a cad-like feature, which create edges that have consistent distance from original selected edges.
 * Version: 0.1.3
