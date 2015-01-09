@@ -13,6 +13,14 @@ Specifically coded to behave like the CAD functions 'Extend Towards', 'Trim' and
 * Author: zeffii (dealga mcardle) and contributors. 
 * url: http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Modeling/Edge_Slice
 
+### Enhanced cursor control
+Cursor history and bookmarks; drag/snap cursor.
+
+* Author: dairin0d
+* Wiki: http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/3D_interaction/Enhanced_3D_Cursor
+* Repository: https://github.com/dairin0d/enhanced-3d-cursor
+
+
 ### Floor board generator
 Simple script that could create floor boards suitable for architectural renders like those available in some other modelling packages
 * Version: 0.0.1
